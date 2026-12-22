@@ -1,0 +1,6 @@
+{
+  "name": "Nollus",
+  "description": "Browser Android fokus privasi dengan Perisai anti-iklan, manajemen tab & container, mode Tor & proxy fail-closed, toolkit OSINT pasif, DevTools/Inspector, alat keamanan siber, vault sandi terenkripsi, alias URL visual, dan kustomisasi penuh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Nollus</string>
+    <string name="app_full_name">Nollus</string>
+    <string name="tor_beta_banner">Mode Tor (Beta): Tidak setara Tor Browser. Memerlukan Orbot/SOCKS5 lokal aktif.</string>
+    <string name="search_or_url_hint">Cari atau masukkan URL</string>
+    <string name="shield_active">Perisai aktif</string>
+    <string name="shield_disabled">Perisai nonaktif</string>
+    <string name="kill_switch_blocked">Koneksi ditahan (fail-closed)</string>
+    <string name="panic_confirm_title">Hapus sesi sekarang?</string>
+    <string name="reset_defaults">Kembalikan default</string>
+</resources>
